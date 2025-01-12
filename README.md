@@ -1,8 +1,8 @@
 - 👋 Hi, I’m Doyin
-- 👀 I’m interested in Rust, macros and graph databases
-- 🌱 I’m currently learning Rust
-- 💞️ I’m looking to collaborate on Rust projects
-- 📫 How to reach me didoloan@gmail.com 
+- 👀 I’m code in Rust, Typescript and C#.
+- 🏪 Im familiar with SQL and NoSQL databases.
+- 💞️ I’m looking to collaborate on projects.
+- 📫 How to reach me didoloan@gmail.com
 
 <!---
 didoloan/didoloan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
