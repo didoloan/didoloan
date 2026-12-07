@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Doyin
 - 👀 I code in Rust, Typescript and C#.
-- 🏪 I familiar with SQL and NoSQL databases.
+- 🏪 I'm familiar with SQL and NoSQL databases.
 - 💞️ I’m looking to collaborate on projects.
 - 📫 How to reach me didoloan@gmail.com
 
